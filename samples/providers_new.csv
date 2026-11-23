@@ -1,0 +1,60 @@
+name,specialty,street,city,phone,provider_ref
+Maya Rahman,Family Medicine,7204 Hawthorn Street,Millbrook,555-474-8390,P-7008
+Elena Dlamini,Oncology,3978 Juniper Street,Harbor Point,555-878-6913,P-7038
+Vera Tanaka,Orthopedics,1037 Juniper Street,Lakeside Junction,555-512-5817,P-7046
+"Rahman, Farid",Psychiatry,939 Maple St,Glenwood,555-485-7840,P-7015
+Ines Vargas,Cardiology,8139 Willow St,Millbrook,(555) 630-2078,P-7001
+"Santos, Elena",Dermatology,9784 Elm Street,Springfield Heights,555-599-1379,P-7048
+"Quispe, Ines",Psychiatry,8047 Birch Street,Glenwood,555-101-8321,P-7030
+Rosa Eriksen,Neurology,634 Juniper Street,Fairhaven,555-890-1510,P-7002
+Carla Yilmaz,Oncology,8562 Elm St,Millbrook,555-517-6755,P-7031
+Priya Jensen,Psychiatry,4894 Hawthorn Street,Ashford,555-418-9701,P-7050
+"Zielinski, Zoe",Neurology,2410 Pine Street,Brookvale,555-645-8619,P-7006
+Kira Eriksen,Pediatrics,288 Cedar Street,Brookvale,555-358-2163,P-7028
+"Quispe, Quinn",Orthopedics,631 Birch Street,Dunmore,555-345-5734,P-7024
+Sam Xu,Family Medicine,1280 Willow St,Millbrook,(555) 779-5424,P-7013
+"Moreau, Priya",Orthopedics,4722 Spruce St,Millbrook,555-427-6488,P-7003
+Ana Rahman,Neurology,1544 Birch Street,Dunmore,555-334-0636,P-7044
+Farid Abbott,Pediatrics,8205 Maple St,North Riverside,555-165-4612,P-7011
+Maya Okafor,Pediatrics,1993 Hawthorn St,North Riverside,(555) 385-2463,P-7025
+Liam Chen,Orthopedics,4521 Willow Street,Brookvale,555-931-8041,P-7016
+Farid Vargas,Oncology,6696 Maple St,Glenwood,555-751-0108,P-7059
+Quinn Chen,Family Medicine,4725 Juniper St,Brookvale,(555) 963-0051,P-7029
+Elena Abbott,Psychiatry,693 Hawthorn Street,Cedar Falls,555-352-3002,P-7004
+Grace Vargas,Orthopedics,8942 Spruce St,Lakeside Junction,(555) 808-7012,P-7053
+Dev Dlamini,Pediatrics,7818 Hawthorn Street,Ashford,555-924-2220,P-7052
+Ben Eriksen,Cardiology,2968 Cedar St,Harbor Point,(555) 797-9151,P-7017
+Jonah Yilmaz,Pediatrics,953 Cedar St,Millbrook,555-643-2967,P-7047
+Rosa Walsh,Oncology,3691 Hawthorn Street,Lakeside Junction,555-128-5254,P-7022
+Grace Xu,Neurology,582 Spruce Street,Harbor Point,555-129-5890,P-7032
+Dev Tanaka,Psychiatry,4474 Willow Street,Millbrook,555-706-1445,P-7026
+"Eriksen, Liam",Oncology,5134 Elm St,Millbrook,(555) 607-2920,P-7009
+Noor Zielinski,Neurology,5028 Oak St,Brookvale,(555) 429-3948,P-7049
+Hugo Tanaka,Neurology,7055 Hawthorn St,Cedar Falls,555-296-5831,P-7035
+"Vargas, Hugo",Family Medicine,8097 Spruce St,Fairhaven,555-219-8737,P-7027
+"Eriksen, Jonah",Dermatology,6889 Juniper Street,Millbrook,555-963-9681,P-7036
+Vera Ueda,Family Medicine,4024 Juniper Street,Lakeside Junction,555-749-2164,P-7020
+Ximena Petrov,Dermatology,7072 Cedar Street,Ashford,555-695-1992,P-7058
+Zane Holloway,Radiology,1 Market Square,Glenwood,555-777-0101,P-7999
+Jonah Zielinski,Oncology,9806 Elm Street,Elm Grove,555-854-8127,P-7010
+"Walsh, Farid",Neurology,3829 Cedar St,Cedar Falls,(555) 305-1321,P-7033
+Hugo Kowalski,Orthopedics,1344 Cedar St,Lakeside Junction,555-339-0316,P-7043
+Noor Walsh,Neurology,1187 Pine St,Millbrook,(555) 713-0982,P-7005
+Maya Nakamura,Oncology,4642 Birch St,Fairhaven,(555) 758-1888,P-7041
+Dev Eriksen,Orthopedics,5996 Birch St,Springfield Heights,555-413-4364,P-7023
+"Kowalski, Ana",Psychiatry,8499 Maple St,Springfield Heights,(555) 675-2363,P-7057
+"Dlamini, Vera",Dermatology,5904 Pine St,Harbor Point,555-808-3843,P-7039
+Ines Chen,Orthopedics,5410 Elm St,Dunmore,555-693-5609,P-7007
+Ben Vargas,Cardiology,7570 Oak St,Ashford,(555) 492-8064,P-7037
+Zoe Garcia,Oncology,1299 Willow St,Dunmore,555-693-0939,P-7055
+Quinn Abbott,Orthopedics,805 Juniper Street,Fairhaven,555-378-6788,P-7014
+"Barros, Yusuf",Orthopedics,8344 Pine Street,Glenwood,555-617-9826,P-7042
+Noor Moreau,Dermatology,7446 Spruce St,North Riverside,555-772-3160,P-7019
+"Quispe, Rosa",Neurology,6680 Elm St,Cedar Falls,555-243-9317,P-7051
+"Garcia, Ines",Psychiatry,8897 Juniper St,Glenwood,(555) 271-0885,P-7045
+"Okafor, Jonah",Dermatology,2741 Elm Street,Fairhaven,555-282-9898,P-7018
+Carla Hughes,Cardiology,816 Maple Street,Harbor Point,555-154-6817,P-7056
+Tara Xu,Orthopedics,2441 Cedar Street,North Riverside,555-717-6242,P-7034
+"Lindqvist, Kira",Orthopedics,122 Cedar Street,Millbrook,555-224-1595,P-7054
+"Petrov, Yusuf",Pediatrics,5183 Maple Street,Cedar Falls,555-807-9608,P-7000
+"Jensen, Hugo",Psychiatry,3182 Elm St,Dunmore,(555) 823-5370,P-7021

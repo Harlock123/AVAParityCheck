@@ -1,0 +1,11 @@
+plan_code,plan_name,base_premium
+BRZ,Bronze,210.00
+SLV,Silver,320.00
+GLD,Gold,455.00
+PLT,Platinum,610.00
+HSA,HSA Saver,180.00
+SNR,Senior Plus,275.00
+CHD,Child,95.00
+FAM,Family,890.00
+CAT,Catastrophic,120.00
+DEN,Dental Only,42.00

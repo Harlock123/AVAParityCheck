@@ -1,0 +1,29 @@
+{
+  "ConnectionString": "Data Source=legacy.db",
+  "Engine": "Sqlite",
+  "LookupOrdinal": 0,
+  "Entities": [
+    {
+      "Id": "e1",
+      "Label": "main.members",
+      "X": 20,
+      "Y": 20,
+      "Width": 160,
+      "Height": 40,
+      "EntityType": "Table",
+      "TableSource": {
+        "TableName": "main.members",
+        "IsView": false,
+        "SelectedColumns": [
+          "member_id",
+          "first_name",
+          "last_name",
+          "plan_code",
+          "monthly_premium"
+        ],
+        "ColumnAliases": {}
+      }
+    }
+  ],
+  "Connectors": []
+}

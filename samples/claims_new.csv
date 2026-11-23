@@ -1,0 +1,400 @@
+claim_id,line_no,member_id,service_date,procedure_code,billed_amount,paid_amount,status,diagnosis
+C5001,1,M1204,2026-03-02,99203,501.55,-599.65,A,"Major depressive disorder, sin"
+C5001,2,M1095,2026-04-19,71046,839.85,423.65,P,Type 2 diabetes mellitus witho
+C5002,1,M1140,2026-06-02,93000,50.40,588,P,Low back pain
+C5002,2,M1292,2026-10-15,99214,513.95,0.00,D,Essential hypertension
+C5002,3,M1039,2026-08-11,99203,879.10,424.45,P,Type 2 diabetes mellitus witho
+C5003,1,M1169,2026-05-30,99214,228.55,426.15,P,Acute upper respiratory infect
+C5003,2,M1274,2026-01-24,99213,482.40,62.45,P,Essential hypertension
+C5004,1,M1125,2026-06-21,90471,297.70,377.85,P,Acute upper respiratory infect
+C5004,2,M1125,2026-03-04,93000,469.55,61.85,P,"Major depressive disorder, sin"
+C5005,1,M1034,2026-10-05,97110,711.95,574.45,P,Acute upper respiratory infect
+C5005,2,M1129,2026-06-28,93000,414.85,105.15,P,Routine child health examinati
+C5005,3,M1024,2026-08-17,97110,425.10,561.35,P,Low back pain
+C5006,1,M1182,2026-01-03,90471,751.95,251.85,P,"Hyperlipidemia, unspecified"
+C5006,2,M1113,2026-04-28,99203,845.70,127.15,P,Encounter for immunization
+C5006,3,M1233,2026-01-10,99213,74.40,0.00,D,"Hyperlipidemia, unspecified"
+C5007,1,M1103,2026-08-05,90471,406.25,0.00,D,Essential hypertension
+C5008,1,M1198,2026-04-17,93000,346.95,-49.85,A,Essential hypertension
+C5009,1,M1194,2026-07-04,80053,235.10,-308.65,A,"Hyperlipidemia, unspecified"
+C5009,2,M1109,2026-08-07,71046,763.55,-118.35,A,Type 2 diabetes mellitus witho
+C5009,3,M1288,2026-08-09,99214,304.25,55.65,P,"Major depressive disorder, sin"
+C5010,1,M1093,2026-03-24,97110,708.10,235.35,P,"Major depressive disorder, sin"
+C5010,2,M1261,2026-01-12,80053,120.95,547.65,P,Type 2 diabetes mellitus witho
+C5010,3,M1214,2026-05-14,90471,190.40,-563.65,A,"Major depressive disorder, sin"
+C5011,1,M1193,2026-10-24,99214,604.25,468.65,P,Routine child health examinati
+C5011,2,M1094,2026-05-27,99213,470.25,198.15,P,Acute upper respiratory infect
+C5012,1,M1153,2026-02-28,99213,217.70,233.35,P,Essential hypertension
+C5013,1,M1079,2026-04-17,71046,806.25,444.35,P,Encounter for immunization
+C5013,2,M1005,2026-02-26,90471,505.85,-583.15,A,Encounter for immunization
+C5014,1,M1075,2026-06-26,99214,671.95,-260.65,A,Encounter for immunization
+C5015,1,M1191,2026-04-17,99214,223.25,-260.35,A,Type 2 diabetes mellitus witho
+C5015,2,M1153,2026-09-08,90471,640.55,239.45,P,"Major depressive disorder, sin"
+C5016,1,M1233,2026-03-11,90471,362.40,0.00,D,Routine child health examinati
+C5017,1,M1079,2026-06-28,71046,77.55,136.15,P,Encounter for immunization
+C5017,2,M1024,2026-10-16,93000,786.55,252.85,P,"Major depressive disorder, sin"
+C5017,3,M1078,2026-04-02,99213,739.25,-532.35,A,Low back pain
+C5018,1,M1042,2026-07-23,80053,274.70,511.45,P,"Major depressive disorder, sin"
+C5018,2,M1081,2026-02-17,97110,688.70,212.85,P,Type 2 diabetes mellitus witho
+C5018,3,M1110,2026-01-17,99214,785.40,-67.45,A,Essential hypertension
+C5019,1,M1295,2026-06-16,99213,74.85,141,P,"Major depressive disorder, sin"
+C5019,2,M1024,2026-10-11,99214,419.70,580.35,P,Acute upper respiratory infect
+C5020,1,M1013,2026-01-03,80053,322.40,-177.35,A,"Hyperlipidemia, unspecified"
+C5021,1,M1093,2026-10-08,99203,321.70,174.15,P,Low back pain
+C5021,2,M1280,2026-10-12,93000,520.95,405.15,P,Encounter for immunization
+C5021,3,M1019,2026-10-22,97110,521.10,0.00,D,Low back pain
+C5022,1,M1021,2026-08-25,97110,294.85,356.45,P,Acute upper respiratory infect
+C5023,1,M1090,2026-07-14,90471,555.70,0.00,D,"Hyperlipidemia, unspecified"
+C5023,2,M1184,2026-06-05,99203,631.85,0.00,D,Type 2 diabetes mellitus witho
+C5024,1,M1168,2026-03-24,80053,219.40,83.35,P,Encounter for immunization
+C5025,1,M1194,2026-03-17,80053,698.10,529.65,P,Routine child health examinati
+C5026,1,M1196,2026-03-14,99203,173.55,55.85,P,Acute upper respiratory infect
+C5026,2,M1225,2026-02-26,99213,277.25,408.35,P,"Hyperlipidemia, unspecified"
+C5026,3,M1070,2026-07-01,99214,888.70,367.45,P,Acute upper respiratory infect
+C5027,1,M1227,2026-05-25,93000,559.40,0.00,D,Routine child health examinati
+C5028,1,M1281,2026-10-07,93000,624.25,0.00,D,Essential hypertension
+C5029,1,M1027,2026-07-16,71046,831.10,500.45,P,Type 2 diabetes mellitus witho
+C5029,2,M1189,2026-05-27,99214,739.10,57.85,P,"Major depressive disorder, sin"
+C5030,1,M1196,2026-04-11,80053,484.55,84.35,P,Type 2 diabetes mellitus witho
+C5031,1,M1237,2026-07-01,80053,561.40,438.35,P,Routine child health examinati
+C5031,2,M1154,2026-10-21,97110,897.10,-368.85,A,Routine child health examinati
+C5032,1,M1067,2026-05-24,90471,748.70,322.45,P,"Major depressive disorder, sin"
+C5032,2,M1154,2026-06-10,99214,93.70,394.85,P,Low back pain
+C5032,3,M1262,2026-06-29,80053,515.85,0.00,D,Type 2 diabetes mellitus witho
+C5033,1,M1141,2026-10-12,99213,524.95,379.85,P,"Hyperlipidemia, unspecified"
+C5033,2,M1062,2026-08-23,99213,71.10,600.85,P,"Major depressive disorder, sin"
+C5034,1,M1225,2026-05-02,99203,187.55,360.35,P,Essential hypertension
+C5034,2,M1287,2026-06-26,71046,596.95,89.45,P,"Major depressive disorder, sin"
+C5035,1,M1114,2026-05-22,99203,880.10,531.15,P,Type 2 diabetes mellitus witho
+C5036,1,M1268,2026-04-17,93000,467.55,492.65,P,Acute upper respiratory infect
+C5037,1,M1126,2026-07-21,97110,180.55,372.45,P,"Major depressive disorder, sin"
+C5037,2,M1245,2026-08-06,99213,354.85,247.35,P,"Hyperlipidemia, unspecified"
+C5037,3,M1148,2026-06-26,93000,99.95,36.65,P,Essential hypertension
+C5038,1,M1124,2026-02-05,90471,286.95,350.15,P,Encounter for immunization
+C5039,1,M1132,2026-01-15,97110,222.70,479.65,P,Encounter for immunization
+C5040,1,M1145,2026-08-30,99214,449.95,0.00,D,Type 2 diabetes mellitus witho
+C5041,1,M1171,2026-01-02,99214,879.70,276.85,P,Acute upper respiratory infect
+C5042,1,M1086,2026-04-01,99213,223.95,0.00,D,Routine child health examinati
+C5042,2,M1126,2026-07-26,80053,333.55,0.00,D,Type 2 diabetes mellitus witho
+C5043,1,M1168,2026-04-25,90471,726.55,331.15,P,Acute upper respiratory infect
+C5044,1,M1286,2026-07-20,99213,358.40,476.35,P,"Hyperlipidemia, unspecified"
+C5044,2,M1076,2026-03-28,93000,120.70,355.15,P,Low back pain
+C5045,1,M1229,2026-08-07,90471,710.40,405.15,P,Essential hypertension
+C5046,1,M1090,2026-09-06,93000,556.40,0.00,D,Low back pain
+C5047,1,M1260,2026-08-16,80053,674.25,401.15,P,Type 2 diabetes mellitus witho
+C5047,2,M1048,2026-01-02,71046,715.85,503.65,P,Encounter for immunization
+C5047,3,M1106,2026-07-04,99214,797.85,0.00,D,"Hyperlipidemia, unspecified"
+C5048,1,M1268,2026-10-12,97110,863.10,0.00,D,"Hyperlipidemia, unspecified"
+C5048,2,M1300,2026-06-27,90471,875.10,0.00,D,Type 2 diabetes mellitus witho
+C5048,3,M1276,2026-09-19,99214,733.10,112.85,P,Low back pain
+C5049,1,M1056,2026-01-16,99203,345.10,200.65,P,"Hyperlipidemia, unspecified"
+C5050,1,M1125,2026-04-22,97110,859.25,210.45,P,Encounter for immunization
+C5050,2,M1003,2026-07-03,93000,619.10,213.65,P,Routine child health examinati
+C5050,3,M1131,2026-02-15,71046,536.55,247.45,P,Acute upper respiratory infect
+C5051,1,M1277,2026-09-15,93000,600.85,591.45,P,Acute upper respiratory infect
+C5051,2,M1179,2026-07-28,99214,523.55,0.00,D,Type 2 diabetes mellitus witho
+C5051,3,M1141,2026-06-25,99214,646.55,463.15,P,Low back pain
+C5052,1,M1166,2026-01-22,97110,812.55,550.85,P,"Hyperlipidemia, unspecified"
+C5052,2,M1299,2026-04-26,80053,435.10,0.00,D,Acute upper respiratory infect
+C5053,1,M1249,2026-07-10,97110,414.95,587.65,P,Acute upper respiratory infect
+C5053,2,M1111,2026-05-08,80053,393.55,0.00,D,Type 2 diabetes mellitus witho
+C5053,3,M1284,2026-01-28,93000,652.85,213.65,P,"Hyperlipidemia, unspecified"
+C5054,1,M1234,2026-10-24,97110,665.85,0.00,D,"Hyperlipidemia, unspecified"
+C5054,2,M1259,2026-10-23,97110,385.10,536.65,P,"Major depressive disorder, sin"
+C5054,3,M1264,2026-01-21,97110,253.10,365.85,P,Low back pain
+C5055,1,M1167,2026-07-13,99214,105.40,63.65,P,Encounter for immunization
+C5055,2,M1140,2026-09-20,93000,184.70,0.00,D,"Major depressive disorder, sin"
+C5056,1,M1076,2026-07-14,99203,460.85,390.45,P,Acute upper respiratory infect
+C5056,2,M1005,2026-08-29,99203,669.70,180.85,P,Low back pain
+C5056,3,M1105,2026-01-19,71046,216.55,246.45,P,Routine child health examinati
+C5057,1,M1284,2026-04-14,80053,63.95,451.85,P,Acute upper respiratory infect
+C5057,2,M1089,2026-09-21,99213,192.25,511.85,P,"Hyperlipidemia, unspecified"
+C5058,1,M1138,2026-06-09,80053,741.95,317.65,P,Routine child health examinati
+C5059,1,M1246,2026-02-08,97110,242.40,0.00,D,Acute upper respiratory infect
+C5059,2,M1139,2026-02-05,90471,574.70,0.00,D,Low back pain
+C5059,3,M1094,2026-03-05,99203,880.40,-54.15,A,Type 2 diabetes mellitus witho
+C5060,1,M1041,2026-10-22,80053,785.70,599.45,P,Acute upper respiratory infect
+C5060,2,M1247,2026-01-05,93000,761.85,293.85,P,Acute upper respiratory infect
+C5060,3,M1257,2026-01-18,99213,794.70,244.35,P,Essential hypertension
+C5061,1,M1085,2026-03-13,80053,155.25,551.35,P,Routine child health examinati
+C5062,1,M1202,2026-10-11,90471,722.55,269.45,P,Routine child health examinati
+C5062,2,M1297,2026-05-27,99213,96.70,0.00,D,Low back pain
+C5063,1,M1147,2026-09-06,99203,273.95,123.15,P,"Hyperlipidemia, unspecified"
+C5064,1,M1021,2026-03-30,93000,340.40,-186.85,A,Acute upper respiratory infect
+C5064,2,M1211,2026-05-10,90471,632.95,579.35,P,"Major depressive disorder, sin"
+C5064,3,M1297,2026-08-31,80053,467.85,61.15,P,Essential hypertension
+C5065,1,M1007,2026-06-05,90471,482.10,579.45,P,Acute upper respiratory infect
+C5065,2,M1104,2026-03-04,99213,668.25,488.65,P,Acute upper respiratory infect
+C5065,3,M1055,2026-02-19,99203,206.55,174.65,P,"Hyperlipidemia, unspecified"
+C5066,1,M1110,2026-01-22,71046,518.85,436.35,P,Routine child health examinati
+C5066,2,M1113,2026-04-03,90471,586.95,-68.35,A,Acute upper respiratory infect
+C5067,1,M1057,2026-06-08,99214,189.55,123.45,P,Acute upper respiratory infect
+C5067,2,M1128,2026-01-21,97110,809.10,227.85,P,Acute upper respiratory infect
+C5067,3,M1253,2026-03-26,97110,576.95,123.85,P,Encounter for immunization
+C5068,1,M1109,2026-06-24,90471,75.10,116.85,P,Acute upper respiratory infect
+C5069,1,M1160,2026-02-11,93000,218.85,-573.35,A,Essential hypertension
+C5069,2,M1106,2026-10-26,93000,506.25,0.00,D,"Hyperlipidemia, unspecified"
+C5070,1,M1213,2026-01-21,99214,614.70,524.45,P,Low back pain
+C5070,2,M1033,2026-09-05,97110,608.10,360.65,P,Routine child health examinati
+C5071,1,M1128,2026-01-27,99203,425.25,-357.35,A,"Hyperlipidemia, unspecified"
+C5072,1,M1153,2026-09-22,97110,648.40,517.35,P,Essential hypertension
+C5073,1,M1268,2026-08-01,99213,111.10,571.45,P,Low back pain
+C5073,2,M1131,2026-07-15,99203,327.85,416.85,P,Acute upper respiratory infect
+C5074,1,M1073,2026-04-16,80053,86.10,76.45,P,"Hyperlipidemia, unspecified"
+C5075,1,M1114,2026-08-09,99203,818.70,437.85,P,"Major depressive disorder, sin"
+C5075,2,M1245,2026-06-29,97110,409.85,495.85,P,"Hyperlipidemia, unspecified"
+C5075,3,M1116,2026-09-21,90471,304.55,0.00,D,Routine child health examinati
+C5076,1,M1084,2026-03-19,97110,286.55,530.65,P,Essential hypertension
+C5076,2,M1199,2026-04-09,80053,140.95,463.65,P,"Hyperlipidemia, unspecified"
+C5076,3,M1131,2026-03-23,99213,222.95,429.15,P,"Major depressive disorder, sin"
+C5077,1,M1107,2026-03-17,90471,592.40,234.85,P,Routine child health examinati
+C5077,2,M1284,2026-03-29,97110,126.70,543,P,Essential hypertension
+C5078,1,M1243,2026-01-14,90471,660.95,434.85,P,"Major depressive disorder, sin"
+C5078,2,M1284,2026-03-01,71046,724.40,486.45,P,Acute upper respiratory infect
+C5078,3,M1065,2026-04-19,93000,320.25,359.85,P,Essential hypertension
+C5079,1,M1064,2026-01-15,99213,54.10,168.35,P,Acute upper respiratory infect
+C5079,2,M1164,2026-09-23,99213,72.25,403.15,P,"Major depressive disorder, sin"
+C5079,3,M1078,2026-01-15,99203,637.85,577.45,P,Essential hypertension
+C5080,1,M1210,2026-05-12,80053,735.85,407.65,P,"Hyperlipidemia, unspecified"
+C5080,2,M1278,2026-09-29,90471,780.10,133.35,P,Type 2 diabetes mellitus witho
+C5080,3,M1015,2026-02-24,99214,468.70,575.85,P,"Hyperlipidemia, unspecified"
+C5081,1,M1116,2026-01-11,80053,743.85,87.85,P,"Hyperlipidemia, unspecified"
+C5081,2,M1062,2026-08-01,80053,799.70,358.15,P,Routine child health examinati
+C5082,1,M1266,2026-05-12,99214,255.25,305.45,P,Type 2 diabetes mellitus witho
+C5083,1,M1019,2026-07-01,97110,212.40,175.85,P,Essential hypertension
+C5083,2,M1059,2026-04-10,99214,278.25,-285.65,A,Essential hypertension
+C5084,1,M1272,2026-08-10,93000,795.40,83.65,P,Routine child health examinati
+C5084,2,M1044,2026-10-07,93000,93.55,293.85,P,Type 2 diabetes mellitus witho
+C5085,1,M1300,2026-08-02,99213,445.25,571.35,P,Acute upper respiratory infect
+C5085,2,M1061,2026-04-09,99213,822.10,0.00,D,"Major depressive disorder, sin"
+C5086,1,M1008,2026-02-19,71046,552.25,256.15,P,Encounter for immunization
+C5086,2,M1066,2026-04-12,99203,599.10,36.65,P,Routine child health examinati
+C5087,1,M1129,2026-09-05,99214,864.10,0.00,D,Routine child health examinati
+C5088,1,M1083,2026-10-17,71046,860.40,186.15,P,Routine child health examinati
+C5088,2,M1245,2026-06-10,97110,161.10,332.65,P,Low back pain
+C5089,1,M1052,2026-02-21,99214,306.95,153.35,P,"Major depressive disorder, sin"
+C5089,2,M1090,2026-08-31,80053,131.55,449.85,P,Type 2 diabetes mellitus witho
+C5090,1,M1287,2026-02-07,99203,703.55,0.00,D,Routine child health examinati
+C5090,2,M1168,2026-03-13,71046,770.40,524.15,P,"Major depressive disorder, sin"
+C5091,1,M1035,2026-05-11,71046,302.55,231.45,P,Type 2 diabetes mellitus witho
+C5092,1,M1117,2026-01-29,99213,830.85,550.45,P,"Hyperlipidemia, unspecified"
+C5092,2,M1283,2026-10-24,93000,367.95,362.85,P,Acute upper respiratory infect
+C5092,3,M1186,2026-06-12,90471,465.10,445.15,P,Type 2 diabetes mellitus witho
+C5093,1,M1022,2026-09-01,90471,646.55,0.00,D,Encounter for immunization
+C5093,2,M1151,2026-10-10,71046,574.40,581.45,P,Acute upper respiratory infect
+C5093,3,M1218,2026-06-06,93000,896.55,267.35,P,Acute upper respiratory infect
+C5094,1,M1054,2026-06-20,80053,674.85,294.15,P,Acute upper respiratory infect
+C5094,2,M1089,2026-05-12,80053,878.85,161.35,P,"Hyperlipidemia, unspecified"
+C5095,1,M1059,2026-06-08,80053,539.25,163,P,Encounter for immunization
+C5095,2,M1286,2026-08-12,99213,252.25,0.00,D,"Major depressive disorder, sin"
+C5096,1,M1094,2026-07-29,90471,104.55,511.45,P,Low back pain
+C5096,2,M1099,2026-09-27,80053,766.25,447.65,P,Acute upper respiratory infect
+C5096,3,M1083,2026-03-23,71046,321.85,430.65,P,Routine child health examinati
+C5097,1,M1010,2026-09-01,93000,812.25,-81.35,A,Essential hypertension
+C5098,1,M1248,2026-05-20,93000,830.40,0.00,D,Type 2 diabetes mellitus witho
+C5099,1,M1100,2026-05-16,99213,465.10,531.85,P,Encounter for immunization
+C5099,2,M1107,2026-01-27,99213,99.40,0.00,D,Low back pain
+C5100,1,M1114,2026-05-08,99213,888.25,168.65,P,Type 2 diabetes mellitus witho
+C5100,2,M1029,2026-05-16,71046,373.95,574.15,P,Encounter for immunization
+C5101,1,M1284,2026-03-02,99203,365.10,0.00,D,Encounter for immunization
+C5102,1,M1134,2026-05-22,90471,543.95,535.35,P,Essential hypertension
+C5102,2,M1212,2026-09-04,80053,807.40,58.65,P,"Hyperlipidemia, unspecified"
+C5103,1,M1080,2026-08-04,99214,607.40,198.45,P,Routine child health examinati
+C5103,2,M1215,2026-09-30,90471,716.40,114.75,P,Routine child health examinati
+C5104,1,M1044,2026-09-24,97110,213.95,451.15,P,Essential hypertension
+C5105,1,M1049,2026-05-11,93000,109.85,501.35,P,Acute upper respiratory infect
+C5106,1,M1181,2026-07-07,80053,292.10,293.45,P,Routine child health examinati
+C5106,2,M1280,2026-10-28,93000,196.55,442.85,P,Essential hypertension
+C5107,1,M1094,2026-03-07,99203,777.25,0.00,D,Routine child health examinati
+C5107,2,M1176,2026-08-06,80053,521.25,482.15,P,"Hyperlipidemia, unspecified"
+C5108,1,M1095,2026-02-14,90471,344.40,0.00,D,Routine child health examinati
+C5108,2,M1161,2026-08-11,99213,85.70,-196.45,A,Essential hypertension
+C5108,3,M1149,2026-10-22,99203,45.25,0.00,D,"Hyperlipidemia, unspecified"
+C5109,1,M1022,2026-08-22,71046,528.40,0.00,D,Essential hypertension
+C5109,2,M1268,2026-03-20,93000,670.70,307.45,P,Encounter for immunization
+C5109,3,M1281,2026-10-02,80053,640.40,60.65,P,Encounter for immunization
+C5110,1,M1034,2026-02-03,93000,693.70,112.85,P,Low back pain
+C5111,1,M1246,2026-10-19,99214,527.85,384.15,P,"Hyperlipidemia, unspecified"
+C5111,2,M1271,2026-09-28,99214,113.70,0.00,D,"Hyperlipidemia, unspecified"
+C5112,1,M1131,2026-04-07,93000,333.70,336.65,P,Acute upper respiratory infect
+C5112,2,M1048,2026-01-04,99214,846.40,567.45,P,Type 2 diabetes mellitus witho
+C5113,1,M1073,2026-10-19,71046,217.40,0.00,D,Essential hypertension
+C5114,1,M1010,2026-09-22,80053,563.25,292.85,P,Essential hypertension
+C5114,2,M1133,2026-07-16,71046,121.25,66.45,P,Essential hypertension
+C5115,1,M1148,2026-09-03,90471,182.10,0.00,D,"Major depressive disorder, sin"
+C5116,1,M1087,2026-04-28,99214,406.25,454,P,Essential hypertension
+C5116,2,M1232,2026-03-22,99203,815.10,0.00,D,Type 2 diabetes mellitus witho
+C5117,1,M1145,2026-06-02,90471,458.85,0.00,D,"Major depressive disorder, sin"
+C5118,1,M1209,2026-10-07,71046,611.10,433.65,P,"Hyperlipidemia, unspecified"
+C5118,2,M1172,2026-04-04,99213,233.95,513.15,P,Routine child health examinati
+C5118,3,M1065,2026-01-08,99214,271.85,68.35,P,Encounter for immunization
+C5119,1,M1144,2026-01-02,99203,236.95,44.45,P,"Hyperlipidemia, unspecified"
+C5119,2,M1091,2026-06-09,99203,817.40,476.15,P,Essential hypertension
+C5119,3,M1033,2026-10-14,90471,829.95,446.45,P,Low back pain
+C5120,1,M1030,2026-06-30,71046,418.40,231.15,P,"Major depressive disorder, sin"
+C5121,1,M1131,2026-01-04,90471,637.25,144.85,P,Type 2 diabetes mellitus witho
+C5121,2,M1240,2026-10-14,99203,419.25,457.35,P,Acute upper respiratory infect
+C5122,1,M1132,2026-07-21,80053,342.70,408.15,P,Acute upper respiratory infect
+C5122,2,M1286,2026-08-03,99203,479.25,290.65,P,"Hyperlipidemia, unspecified"
+C5122,3,M1005,2026-09-18,93000,723.10,211.15,P,Routine child health examinati
+C5123,1,M1125,2026-06-12,93000,202.10,56.65,P,"Major depressive disorder, sin"
+C5124,1,M1042,2026-01-22,80053,820.85,486.65,P,Routine child health examinati
+C5124,2,M1013,2026-04-04,97110,249.55,297.85,P,Routine child health examinati
+C5124,3,M1069,2026-06-17,90471,617.85,0.00,D,Low back pain
+C5125,1,M1093,2026-10-09,97110,759.55,172.65,P,Encounter for immunization
+C5126,1,M1078,2026-02-24,71046,640.40,138.15,P,Low back pain
+C5126,2,M1083,2026-06-23,93000,580.70,205.35,P,Acute upper respiratory infect
+C5126,3,M1122,2026-08-12,99214,336.40,508.15,P,Essential hypertension
+C5127,1,M1247,2026-08-26,93000,451.25,0.00,D,Encounter for immunization
+C5127,2,M1236,2026-04-15,99203,304.25,271.15,P,Essential hypertension
+C5127,3,M1013,2026-04-12,99214,246.55,256.45,P,Low back pain
+C5128,1,M1123,2026-01-09,71046,461.10,-239.65,A,Encounter for immunization
+C5128,3,M1101,2026-04-22,99214,302.55,364.85,P,"Hyperlipidemia, unspecified"
+C5129,1,M1199,2026-05-17,71046,569.70,507.85,P,Low back pain
+C5129,2,M1068,2026-01-26,71046,713.25,114.65,P,Type 2 diabetes mellitus witho
+C5129,3,M1009,2026-05-05,99203,455.95,126.45,P,"Hyperlipidemia, unspecified"
+C5130,1,M1270,2026-01-28,80053,836.10,-214.85,A,Encounter for immunization
+C5130,2,M1215,2026-08-23,99214,547.55,395.65,P,Essential hypertension
+C5131,1,M1190,2026-09-16,97110,843.40,112.15,P,Low back pain
+C5131,2,M1164,2026-06-06,71046,628.55,-452.65,A,Routine child health examinati
+C5132,1,M1290,2026-01-05,99213,168.95,207.15,P,Type 2 diabetes mellitus witho
+C5133,1,M1196,2026-01-08,80053,639.40,0.00,D,Acute upper respiratory infect
+C5134,1,M1120,2026-09-15,97110,593.85,374.65,P,"Hyperlipidemia, unspecified"
+C5135,1,M1033,2026-06-09,97110,724.40,224.15,P,Acute upper respiratory infect
+C5136,1,M1099,2026-01-31,97110,42.55,544.15,P,"Hyperlipidemia, unspecified"
+C5136,2,M1154,2026-07-09,80053,148.10,111.35,P,Acute upper respiratory infect
+C5137,1,M1282,2026-07-08,80053,585.55,414.45,P,Essential hypertension
+C5138,1,M1019,2026-02-04,93000,218.10,588.45,P,"Hyperlipidemia, unspecified"
+C5138,2,M1106,2026-06-05,99213,98.40,0.00,D,Essential hypertension
+C5138,3,M1169,2026-01-09,99203,523.85,337.45,P,Low back pain
+C5139,1,M1284,2026-01-28,97110,539.40,113.65,P,Routine child health examinati
+C5140,1,M1166,2026-06-27,99213,265.10,0.00,D,"Major depressive disorder, sin"
+C5141,1,M1032,2026-04-17,99213,68.70,0.00,D,Essential hypertension
+C5141,2,M1127,2026-08-07,99203,449.70,250.65,P,Type 2 diabetes mellitus witho
+C5142,1,M1182,2026-01-13,80053,96.25,71.45,P,"Major depressive disorder, sin"
+C5142,2,M1292,2026-04-23,97110,64.55,-52.15,A,Encounter for immunization
+C5142,3,M1173,2026-04-08,93000,673.40,0.00,D,Essential hypertension
+C5143,1,M1183,2026-05-29,97110,655.10,0.00,D,Low back pain
+C5143,2,M1066,2026-06-30,99213,148.10,112.85,P,Acute upper respiratory infect
+C5144,1,M1110,2026-04-08,99213,617.10,0.00,D,Low back pain
+C5144,2,M1238,2026-09-24,99214,232.70,50.85,P,"Hyperlipidemia, unspecified"
+C5144,3,M1241,2026-04-19,80053,826.95,219.15,P,Acute upper respiratory infect
+C5145,1,M1170,2026-09-03,80053,57.70,209.15,P,"Hyperlipidemia, unspecified"
+C5145,2,M1074,2026-05-05,97110,484.25,126.15,P,Low back pain
+C5146,1,M1078,2026-04-29,90471,534.70,266.65,P,"Hyperlipidemia, unspecified"
+C5146,2,M1184,2026-09-20,99203,177.40,442.35,P,Encounter for immunization
+C5147,1,M1107,2026-02-10,99203,648.40,0.00,D,Routine child health examinati
+C5147,2,M1073,2026-05-18,71046,799.85,279.35,P,Low back pain
+C5148,1,M1007,2026-03-30,90471,880.40,148.65,P,Type 2 diabetes mellitus witho
+C5148,2,M1103,2026-02-21,99213,297.85,85.45,P,Low back pain
+C5149,1,M1158,2026-04-18,99203,319.40,581.65,P,Essential hypertension
+C5149,2,M1022,2026-09-28,97110,880.70,97.15,P,"Major depressive disorder, sin"
+C5150,1,M1179,2026-10-03,99203,156.25,30.45,P,Low back pain
+C5150,2,M1016,2026-03-20,99203,416.95,510.65,P,Essential hypertension
+C5151,1,M1145,2026-09-25,93000,556.25,59.35,P,Encounter for immunization
+C5151,2,M1028,2026-08-29,90471,610.95,0.00,D,Routine child health examinati
+C5151,3,M1288,2026-08-01,93000,716.55,0.00,D,Acute upper respiratory infect
+C5152,1,M1230,2026-01-12,97110,506.95,-280.85,A,Encounter for immunization
+C5152,2,M1071,2026-10-28,80053,72.25,0.00,D,Low back pain
+C5153,1,M1067,2026-04-18,93000,146.85,0.00,D,Acute upper respiratory infect
+C5154,1,M1078,2026-03-19,99214,497.10,422.45,P,Type 2 diabetes mellitus witho
+C5154,2,M1178,2026-01-15,90471,412.25,0.00,D,Encounter for immunization
+C5154,3,M1268,2026-08-19,99214,792.70,504.15,P,Acute upper respiratory infect
+C5155,1,M1040,2026-01-28,80053,663.95,520.64,P,Encounter for immunization
+C5155,2,M1092,2026-03-31,80053,819.10,527.65,P,Acute upper respiratory infect
+C5155,3,M1006,2026-05-02,99203,482.10,-339.15,A,Low back pain
+C5156,1,M1297,2026-04-25,97110,675.85,77.65,P,Essential hypertension
+C5157,1,M1270,2026-02-13,99213,220.10,589.45,P,Type 2 diabetes mellitus witho
+C5157,2,M1202,2026-08-04,93000,694.25,53.35,P,"Hyperlipidemia, unspecified"
+C5158,1,M1242,2026-08-07,90471,746.85,398.15,P,Encounter for immunization
+C5158,2,M1287,2026-07-19,99203,597.10,457.45,P,Essential hypertension
+C5158,3,M1129,2026-10-18,99213,514.55,167.85,P,Acute upper respiratory infect
+C5159,1,M1257,2026-03-30,90471,184.55,472.15,P,"Major depressive disorder, sin"
+C5160,1,M1012,2026-08-25,99214,104.70,73.85,P,"Major depressive disorder, sin"
+C5161,1,M1188,2026-05-18,71046,106.10,42.35,P,Type 2 diabetes mellitus witho
+C5161,2,M1021,2026-05-28,93000,294.40,215.35,P,Essential hypertension
+C5161,3,M1208,2026-09-17,80053,439.85,0.00,D,Essential hypertension
+C5162,1,M1163,2026-08-27,71046,635.85,62.35,P,Encounter for immunization
+C5162,2,M1236,2026-04-06,71046,418.10,233.35,P,"Hyperlipidemia, unspecified"
+C5163,1,M1227,2026-06-01,71046,556.10,144.15,P,Essential hypertension
+C5164,1,M1131,2026-04-07,99203,538.70,0.00,D,Essential hypertension
+C5164,2,M1116,2026-04-28,99203,825.40,260.45,P,"Major depressive disorder, sin"
+C5165,1,M1234,2026-04-12,80053,699.95,33.35,P,"Major depressive disorder, sin"
+C5165,2,M1178,2026-02-23,97110,870.25,92.15,P,Type 2 diabetes mellitus witho
+C5166,1,M1253,2026-07-19,93000,453.55,-60.85,A,Acute upper respiratory infect
+C5166,2,M1138,2026-03-21,99203,824.40,338.45,P,"Hyperlipidemia, unspecified"
+C5167,1,M1026,2026-03-29,71046,818.70,0.00,D,Encounter for immunization
+C5168,1,M1029,2026-08-28,99213,97.25,-166.35,A,Encounter for immunization
+C5168,2,M1193,2026-09-15,93000,737.95,-415.15,A,Essential hypertension
+C5168,3,M1178,2026-06-25,80053,329.40,580.15,P,Routine child health examinati
+C5169,1,M1208,2026-09-19,90471,847.10,0.00,D,Routine child health examinati
+C5170,1,M1280,2026-06-22,99213,158.25,-513.85,A,"Hyperlipidemia, unspecified"
+C5171,1,M1014,2026-05-02,99214,173.55,175.85,P,"Major depressive disorder, sin"
+C5172,1,M1229,2026-04-10,99214,859.10,-342.15,A,"Hyperlipidemia, unspecified"
+C5173,1,M1004,2026-10-21,99203,134.95,491.85,P,Essential hypertension
+C5173,2,M1096,2026-04-06,80053,752.70,0.00,D,Essential hypertension
+C5173,3,M1093,2026-05-19,80053,129.10,526.35,P,Routine child health examinati
+C5174,1,M1180,2026-09-29,90471,50.25,360.15,P,Essential hypertension
+C5175,1,M1006,2026-08-09,97110,798.70,289.45,P,Low back pain
+C5175,2,M1102,2026-01-16,71046,475.95,519.15,P,Type 2 diabetes mellitus witho
+C5175,3,M1281,2026-02-09,80053,403.25,285.35,P,Routine child health examinati
+C5176,1,M1197,2026-10-26,99203,750.40,0.00,D,Type 2 diabetes mellitus witho
+C5176,2,M1248,2026-09-25,90471,504.70,186.35,P,Low back pain
+C5177,1,M1005,2026-08-05,80053,723.95,271.45,P,Encounter for immunization
+C5178,1,M1265,2026-10-24,71046,718.55,400.35,P,Low back pain
+C5178,2,M1216,2026-07-10,99203,271.85,86.45,P,Encounter for immunization
+C5179,1,M1043,2026-10-20,71046,484.70,186.15,P,Acute upper respiratory infect
+C5179,2,M1033,2026-05-12,80053,442.95,142.35,P,"Major depressive disorder, sin"
+C5179,3,M1002,2026-03-02,90471,380.70,579.35,P,"Major depressive disorder, sin"
+C5180,1,M1190,2026-03-27,99214,40.85,63.65,P,Encounter for immunization
+C5180,2,M1278,2026-03-03,99213,602.55,263.65,P,Essential hypertension
+C5180,3,M1290,2026-07-02,80053,469.25,500.45,P,"Major depressive disorder, sin"
+C5181,1,M1289,2026-09-20,93000,434.10,178.85,P,Low back pain
+C5182,1,M1282,2026-08-30,71046,789.85,70.45,P,"Hyperlipidemia, unspecified"
+C5182,2,M1031,2026-10-03,99203,115.10,262.15,P,Acute upper respiratory infect
+C5182,3,M1054,2026-03-14,97110,612.95,480.85,P,Acute upper respiratory infect
+C5183,1,M1017,2026-10-21,71046,487.95,576.65,P,Encounter for immunization
+C5184,1,M1055,2026-06-27,80053,82.40,0.00,D,"Hyperlipidemia, unspecified"
+C5184,2,M1148,2026-01-17,99214,306.10,0.00,D,Type 2 diabetes mellitus witho
+C5184,3,M1232,2026-09-10,90471,87.85,0.00,D,Low back pain
+C5185,1,M1229,2026-10-17,99203,483.70,-556.35,A,"Major depressive disorder, sin"
+C5185,2,M1037,2026-08-06,97110,431.40,148.85,P,Routine child health examinati
+C5185,3,M1210,2026-03-06,99203,389.70,207.65,P,Encounter for immunization
+C5186,1,M1226,2026-10-08,97110,758.70,506.45,P,Routine child health examinati
+C5186,2,M1050,2026-09-11,80053,768.40,53.85,P,Low back pain
+C5187,1,M1009,2026-09-19,99214,597.85,262.85,P,Encounter for immunization
+C5188,1,M1123,2026-03-16,71046,55.85,-435.45,A,Essential hypertension
+C5189,1,M1237,2026-06-13,90471,824.70,38.35,P,Low back pain
+C5189,2,M1095,2026-02-13,99213,273.40,-532.45,A,Essential hypertension
+C5189,3,M1033,2026-07-23,97110,483.70,444.15,P,"Hyperlipidemia, unspecified"
+C5190,1,M1223,2026-03-31,99213,880.10,0.00,D,Essential hypertension
+C5191,1,M1179,2026-03-07,97110,85.10,0.00,D,Low back pain
+C5191,2,M1233,2026-03-07,71046,769.10,540,P,Essential hypertension
+C5191,3,M1073,2026-09-09,93000,739.55,563.15,P,Type 2 diabetes mellitus witho
+C5192,1,M1283,2026-09-06,71046,856.40,593.35,P,"Major depressive disorder, sin"
+C5192,2,M1049,2026-07-30,99214,112.95,600.35,P,"Hyperlipidemia, unspecified"
+C5192,3,M1069,2026-09-16,97110,221.25,350.15,P,"Hyperlipidemia, unspecified"
+C5193,1,M1237,2026-10-05,71046,779.40,0.00,D,Encounter for immunization
+C5194,1,M1048,2026-01-29,71046,838.85,249.15,P,Encounter for immunization
+C5194,2,M1193,2026-05-04,90471,225.40,-558.45,A,Acute upper respiratory infect
+C5195,1,M1015,2026-10-11,99203,631.95,83.65,P,Encounter for immunization
+C5195,2,M1098,2026-01-17,80053,529.85,-188.35,A,Low back pain
+C5195,3,M1087,2026-09-05,99214,672.10,349.65,P,Essential hypertension
+C5196,1,M1239,2026-04-03,99214,251.40,442.85,P,Low back pain
+C5197,1,M1286,2026-04-26,99203,89.10,74.85,P,Routine child health examinati
+C5197,2,M1074,2026-06-16,71046,425.55,168.85,P,"Major depressive disorder, sin"
+C5198,1,M1181,2026-04-16,90471,683.40,0.00,D,"Major depressive disorder, sin"
+C5198,2,M1239,2026-03-15,80053,811.70,120.15,P,Essential hypertension
+C5198,3,M1274,2026-06-10,90471,269.55,364.45,P,Encounter for immunization
+C5199,1,M1223,2026-09-30,99203,626.95,-485.65,A,Encounter for immunization
+C5199,2,M1273,2026-08-30,99213,763.40,574.15,P,Type 2 diabetes mellitus witho
+C5199,3,M1263,2026-02-15,97110,427.40,532.85,P,Encounter for immunization
+C5200,1,M1111,2026-10-04,80053,54.25,0.00,D,Type 2 diabetes mellitus witho
+C5200,2,M1080,2026-01-28,71046,705.85,0.00,D,"Major depressive disorder, sin"
+C5200,3,M1238,2026-04-04,90471,676.25,270.45,P,"Major depressive disorder, sin"
+C5201,1,M1142,2026-05-13,99203,378.70,-51.85,A,"Hyperlipidemia, unspecified"
+C5201,2,M1030,2026-07-23,97110,56.70,144.15,P,Acute upper respiratory infect
+C5202,1,M1225,2026-05-16,71046,645.55,522.15,P,Essential hypertension
+C5203,1,M1051,2026-02-24,97110,262.85,0.00,D,Type 2 diabetes mellitus witho
+C5204,1,M1010,2026-09-17,80053,285.55,156.85,P,Type 2 diabetes mellitus witho
+C9999,1,M1001,2026-10-01,99213,120.00,95.00,P,Essential hypertension

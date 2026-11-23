@@ -1,0 +1,176 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:lawgrid="clr-namespace:LAWgrid;assembly=LAWgrid"
+        xmlns:views="clr-namespace:AVAParityCheck.Views"
+        mc:Ignorable="d" d:DesignWidth="1300" d:DesignHeight="800"
+        x:Class="AVAParityCheck.MainWindow"
+        Title="AVA Parity Check"
+        Width="1360" Height="860">
+
+    <Window.Styles>
+        <Style Selector="TabControl#tabsResults > TabItem">
+            <Setter Property="FontSize" Value="15" />
+            <Setter Property="MinHeight" Value="34" />
+            <Setter Property="Padding" Value="10,2" />
+        </Style>
+    </Window.Styles>
+
+    <DockPanel>
+        <Menu DockPanel.Dock="Top">
+            <MenuItem Header="_File">
+                <MenuItem Header="_New Suite" InputGesture="Ctrl+N" Click="OnNewClick" />
+                <MenuItem Header="_Open Suite..." InputGesture="Ctrl+O" Click="OnOpenClick" />
+                <MenuItem Header="_Save Suite" InputGesture="Ctrl+S" Click="OnSaveClick" />
+                <MenuItem Header="Save Suite _As..." Click="OnSaveAsClick" />
+                <Separator />
+                <MenuItem Header="_Export Report..." Click="OnExportClick" />
+                <Separator />
+                <MenuItem Header="E_xit" Click="OnExitClick" />
+            </MenuItem>
+            <MenuItem Header="_Edit">
+                <MenuItem x:Name="UndoMenuItem" Header="_Undo" InputGesture="Ctrl+Z" Click="OnUndoClick" />
+                <MenuItem x:Name="RedoMenuItem" Header="_Redo" InputGesture="Ctrl+Y" Click="OnRedoClick" />
+            </MenuItem>
+            <MenuItem Header="_Run">
+                <MenuItem Header="Run _Check" InputGesture="F5" Click="OnRunCheckClick" />
+                <MenuItem Header="Run _All" InputGesture="F6" Click="OnRunAllClick" />
+            </MenuItem>
+            <MenuItem Header="_AI">
+                <MenuItem x:Name="ChatMenuItem" Header="AI _Chat" InputGesture="F12" ToggleType="CheckBox" Click="OnToggleChatClick" />
+                <Separator />
+                <MenuItem x:Name="SeeValuesMenuItem" Header="Let AI Agents _See Values" ToggleType="CheckBox" Click="OnSeeValuesClick" />
+                <MenuItem Header="_Database Connections..." Click="OnConnectionsClick" />
+                <Separator />
+                <MenuItem x:Name="AllowAgentsMenuItem" Header="_Allow AI Agents (MCP)" ToggleType="CheckBox" Click="OnAllowAgentsClick" />
+                <MenuItem Header="C_onnect an Agent..." Click="OnConnectAgentClick" />
+                <MenuItem Header="_Working Folder..." Click="OnWorkingFolderClick" />
+            </MenuItem>
+        </Menu>
+
+        <Border DockPanel.Dock="Bottom" BorderBrush="Gray" BorderThickness="0,1,0,0" Padding="6,3">
+            <TextBlock x:Name="txtStatusBar" Text="Ready." FontSize="12" />
+        </Border>
+
+        <!-- The AI Chat (F12, AI > AI Chat), made the first time it is shown: MainWindow.Agents.cs. -->
+        <Border x:Name="ChatHolder" DockPanel.Dock="Right" Width="440" IsVisible="False"
+                BorderBrush="Gray" BorderThickness="1,0,0,0" />
+        <!-- Hidden: where render_view draws the results view for agents (controls need a window to take their look). -->
+        <Panel x:Name="AgentStage" DockPanel.Dock="Right" Width="0" Height="0" ClipToBounds="True" IsHitTestVisible="False" />
+
+        <Grid ColumnDefinitions="230,4,*">
+            <!-- The suite's checks -->
+            <DockPanel Grid.Column="0" Margin="6">
+                <TextBlock DockPanel.Dock="Top" Text="Checks" FontWeight="SemiBold" FontSize="14" Margin="2,0,0,6" />
+                <StackPanel DockPanel.Dock="Bottom" Spacing="4" Margin="0,6,0,0">
+                    <Grid ColumnDefinitions="*,4,*">
+                        <Button x:Name="cmdAddCheck" Grid.Column="0" Content="Add Check" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Click="OnAddCheckClick" />
+                        <Button x:Name="cmdRemoveCheck" Grid.Column="2" Content="Remove" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Click="OnRemoveCheckClick" />
+                    </Grid>
+                    <Button x:Name="cmdRunCheck" Content="Run Check (F5)" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Background="#3B82F6" Foreground="White" Click="OnRunCheckClick" />
+                    <Button x:Name="cmdRunAll" Content="Run All (F6)" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Background="#1D4ED8" Foreground="White" Click="OnRunAllClick" />
+                    <TextBlock x:Name="txtSuiteVerdict" FontSize="12" TextWrapping="Wrap" Margin="2,4,0,0" />
+                    <Separator />
+                    <Grid ColumnDefinitions="*,4,*">
+                        <Button x:Name="cmdUndo" Grid.Column="0" Content="Undo" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" IsEnabled="False" Click="OnUndoClick" ToolTip.Tip="Undo (Ctrl+Z)" />
+                        <Button x:Name="cmdRedo" Grid.Column="2" Content="Redo" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" IsEnabled="False" Click="OnRedoClick" ToolTip.Tip="Redo (Ctrl+Y)" />
+                    </Grid>
+                </StackPanel>
+                <ListBox x:Name="lstChecks" />
+            </DockPanel>
+
+            <GridSplitter Grid.Column="1" Width="4" ResizeDirection="Columns" Background="DarkGray" />
+
+            <Grid Grid.Column="2" RowDefinitions="Auto,4,*">
+                <!-- The selected check's setup -->
+                <ScrollViewer Grid.Row="0" MaxHeight="360" VerticalScrollBarVisibility="Auto">
+                    <Grid x:Name="SetupPanel" Margin="8,6" ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto" RowSpacing="5" ColumnSpacing="8">
+                        <TextBlock Grid.Row="0" Grid.Column="0" Text="Check" VerticalAlignment="Center" FontWeight="SemiBold" />
+                        <StackPanel Grid.Row="0" Grid.Column="1" Orientation="Horizontal" Spacing="8">
+                            <TextBox x:Name="txtName" Width="320" Watermark="A name for the check" />
+                            <Button x:Name="cmdApply" Content="Apply Changes" Background="#16A34A" Foreground="White" Click="OnApplyClick" />
+                            <Button x:Name="cmdRevert" Content="Revert" Click="OnRevertClick" />
+                            <TextBlock x:Name="txtSetupProblem" Foreground="#C62828" VerticalAlignment="Center" TextWrapping="Wrap" MaxWidth="420" />
+                        </StackPanel>
+
+                        <TextBlock Grid.Row="1" Grid.Column="0" Text="Old" VerticalAlignment="Center" FontWeight="SemiBold" />
+                        <StackPanel Grid.Row="1" Grid.Column="1" Orientation="Horizontal" Spacing="6">
+                            <ComboBox x:Name="cboOldKind" Width="96" />
+                            <TextBox x:Name="txtOldPath" Width="340" Watermark="File, folder or SQLite database" />
+                            <Button x:Name="cmdOldBrowse" Content="..." Click="OnBrowseOldClick" />
+                            <TextBox x:Name="txtOldSheet" Width="110" Watermark="Sheet" />
+                            <TextBox x:Name="txtOldConnection" Width="140" Watermark="Connection name" />
+                        </StackPanel>
+                        <TextBox x:Name="txtOldSql" Grid.Row="2" Grid.Column="1" Watermark="Old's SELECT (for a sql side)" AcceptsReturn="True" Height="44" FontFamily="monospace" FontSize="12" />
+
+                        <TextBlock Grid.Row="3" Grid.Column="0" Text="New" VerticalAlignment="Center" FontWeight="SemiBold" />
+                        <StackPanel Grid.Row="3" Grid.Column="1" Orientation="Horizontal" Spacing="6">
+                            <ComboBox x:Name="cboNewKind" Width="96" />
+                            <TextBox x:Name="txtNewPath" Width="340" Watermark="File, folder or SQLite database" />
+                            <Button x:Name="cmdNewBrowse" Content="..." Click="OnBrowseNewClick" />
+                            <TextBox x:Name="txtNewSheet" Width="110" Watermark="Sheet" />
+                            <TextBox x:Name="txtNewConnection" Width="140" Watermark="Connection name" />
+                        </StackPanel>
+                        <TextBox x:Name="txtNewSql" Grid.Row="4" Grid.Column="1" Watermark="New's SELECT (for a sql side)" AcceptsReturn="True" Height="44" FontFamily="monospace" FontSize="12" />
+
+                        <TextBlock Grid.Row="5" Grid.Column="0" Text="Keys" VerticalAlignment="Center" />
+                        <StackPanel Grid.Row="5" Grid.Column="1" Orientation="Horizontal" Spacing="6">
+                            <TextBox x:Name="txtKeys" Width="250" Watermark="member_id (or claim_id, line_no)" />
+                            <CheckBox x:Name="chkFuzzy" Content="No key: match fuzzily on" />
+                            <TextBox x:Name="txtFuzzyColumns" Width="230" Watermark="columns (default: all)" />
+                            <TextBlock Text="threshold" VerticalAlignment="Center" />
+                            <TextBox x:Name="txtThreshold" Width="60" Text="0.8" />
+                        </StackPanel>
+
+                        <TextBlock Grid.Row="6" Grid.Column="0" Text="Renamed" VerticalAlignment="Center" />
+                        <StackPanel Grid.Row="6" Grid.Column="1" Orientation="Horizontal" Spacing="6">
+                            <TextBox x:Name="txtMapping" Width="380" Watermark="old → new, e.g. gender → sex" />
+                            <TextBlock Text="Ignored" VerticalAlignment="Center" />
+                            <TextBox x:Name="txtIgnored" Width="250" Watermark="loaded_at, row_guid" />
+                        </StackPanel>
+
+                        <TextBlock Grid.Row="7" Grid.Column="0" Text="Rules" VerticalAlignment="Top" Margin="0,6,0,0" />
+                        <StackPanel Grid.Row="7" Grid.Column="1" Orientation="Horizontal" Spacing="6">
+                            <TextBox x:Name="txtRules" Width="380" Height="52" AcceptsReturn="True" FontSize="12"
+                                     Watermark="one a line: monthly_premium: ± 0.05&#10;city: trim, ignore case&#10;*: null = empty" />
+                            <StackPanel Spacing="3">
+                                <TextBlock Text="Accepted differences" />
+                                <TextBox x:Name="txtAccept" Width="250" Watermark="whitespace, date_format" />
+                            </StackPanel>
+                        </StackPanel>
+                        <TextBlock Grid.Row="8" Grid.Column="1" FontSize="11" Foreground="Gray" TextWrapping="Wrap" MaxWidth="1000" HorizontalAlignment="Left"
+                                   Text="Rules: ± 0.01 (absolute), ± 0.1% (relative), trim, ignore case, date, null = empty; * is every column. Accepted kinds: rounding, whitespace, case, date_format, number_format, punctuation, null_vs_empty, sign_flip, constant_offset, value_mapping, truncation, other." />
+                    </Grid>
+                </ScrollViewer>
+
+                <GridSplitter Grid.Row="1" Height="4" ResizeDirection="Rows" Background="DarkGray" />
+
+                <TabControl x:Name="tabsResults" Grid.Row="2">
+                    <TabItem x:Name="tabSummary" Header="Summary">
+                        <ScrollViewer HorizontalScrollBarVisibility="Disabled">
+                            <views:ResultsView x:Name="ResultsPanel" />
+                        </ScrollViewer>
+                    </TabItem>
+                    <TabItem x:Name="tabDifferences" Header="Differences">
+                        <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto">
+                            <views:DiffGrid x:Name="Differences" HorizontalAlignment="Left" VerticalAlignment="Top" />
+                        </ScrollViewer>
+                    </TabItem>
+                    <TabItem x:Name="tabClasses" Header="Difference Classes">
+                        <lawgrid:LAWgrid x:Name="ClassesGrid" GridTitle="Differences grouped by pattern" />
+                    </TabItem>
+                    <TabItem x:Name="tabOnlyOld" Header="Only in Old">
+                        <lawgrid:LAWgrid x:Name="OnlyOldGrid" GridTitle="Rows only in Old" />
+                    </TabItem>
+                    <TabItem x:Name="tabOnlyNew" Header="Only in New">
+                        <lawgrid:LAWgrid x:Name="OnlyNewGrid" GridTitle="Rows only in New" />
+                    </TabItem>
+                    <TabItem x:Name="tabFiles" Header="Files">
+                        <lawgrid:LAWgrid x:Name="FilesGrid" GridTitle="Files compared (folder checks)" />
+                    </TabItem>
+                </TabControl>
+            </Grid>
+        </Grid>
+    </DockPanel>
+</Window>
