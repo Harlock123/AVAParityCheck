@@ -195,7 +195,7 @@ public sealed class EngineTests
         File.WriteAllText(Path.Combine(dir, "b.txt"), "one\ntwo\ninserted\nthree\nFOUR\n");
         var check = new CheckSpec { Name = "t", Old = new SideSpec { Path = Path.Combine(dir, "a.txt") }, New = new SideSpec { Path = Path.Combine(dir, "b.txt") } };
         Assert.Equal("text", check.Old.ResolvedKind);
-        var r = new ParityEngine().Run(check);
+        var r = new ParityEngine().Run(check, TestContext.Current.CancellationToken);
         Assert.Null(r.Error);
         Assert.Equal("lines", r.Matching);
         Assert.Equal((3, 1, 0, 1), (r.Equal, r.Differing, r.OnlyOld, r.OnlyNew));
@@ -210,7 +210,7 @@ public sealed class EngineTests
         var r = new ParityEngine().Run(new CheckSpec
         {
             Name = "folders", Old = new SideSpec { Path = Samples.File("folders/old") }, New = new SideSpec { Path = Samples.File("folders/new") }, Keys = ["plan_code"],
-        });
+        }, TestContext.Current.CancellationToken);
         Assert.Null(r.Error);
         Assert.Equal("folder", r.Matching);
         Assert.Equal(["legacy_audit.txt", "load_stats.txt", "plans.csv", "summary.txt"], r.Files.Select(f => f.Name));
@@ -231,7 +231,7 @@ public sealed class EngineTests
         {
             Name = "members", Old = new SideSpec { Path = Samples.File("members_old.csv") }, New = new SideSpec { Path = Samples.File("members_new.csv") },
             Keys = ["member_id"], Mapping = new(StringComparer.OrdinalIgnoreCase) { ["gender"] = "sex" },
-        });
+        }, TestContext.Current.CancellationToken);
         Assert.Null(members.Error);
         Assert.Equal((300, 299, 297, 3, 2), (members.OldRows, members.NewRows, members.Differing, members.OnlyOld, members.OnlyNew));
         Assert.Equal(["M1298", "M1299", "M1300"], members.OnlyOldRows.Select(r => r.Key));
@@ -249,7 +249,7 @@ public sealed class EngineTests
         {
             Name = "claims", Old = new SideSpec { Path = Samples.File("claims_old.csv") }, New = new SideSpec { Path = Samples.File("claims_new.csv") },
             Keys = ["claim_id", "line_no"],
-        });
+        }, TestContext.Current.CancellationToken);
         Assert.Equal((2, 1), (claims.OnlyOld, claims.OnlyNew));
         var c = claims.Classes.ToDictionary(x => (x.Column, x.Kind, x.Parameter), x => x.Count);
         Assert.Equal(192, c[("diagnosis", "truncation", "New cut to 30 characters")]);
@@ -263,7 +263,7 @@ public sealed class EngineTests
             Name = "providers", Old = new SideSpec { Path = Samples.File("providers_old.csv") }, New = new SideSpec { Path = Samples.File("providers_new.csv") },
             Mapping = new(StringComparer.OrdinalIgnoreCase) { ["provider_name"] = "name" }, Ignored = ["provider_ref"],
             Fuzzy = new FuzzySpec { Enabled = true, Columns = ["provider_name", "specialty", "city"], Threshold = 0.6, Kinds = new() { ["provider_name"] = "name" } },
-        });
+        }, TestContext.Current.CancellationToken);
         Assert.Equal((58, 2, 1), (providers.Equal + providers.Differing, providers.OnlyOld, providers.OnlyNew));
         Assert.Equal(15, providers.Classes.Single(x => x.Kind == "punctuation").Count);
     }
@@ -278,7 +278,7 @@ public sealed class EngineTests
             Old = new SideSpec { Kind = "qry", Path = Path.Combine(root, "legacy-members.qry") },
             New = new SideSpec { Kind = "sql", Path = Path.Combine(root, "rebuilt.db"), Sql = "SELECT member_id, first_name, last_name, plan_code, monthly_premium FROM members" },
             Keys = ["member_id"],
-        });
+        }, TestContext.Current.CancellationToken);
         Assert.Null(r.Error);
         Assert.Equal((120, 117, 3), (r.OldRows, r.Equal, r.Differing));
         Assert.Equal(("constant_offset", "+0.01", 3), (r.Classes[0].Kind, r.Classes[0].Parameter, r.Classes[0].Count));
@@ -287,7 +287,7 @@ public sealed class EngineTests
         {
             Name = "w", Old = new SideSpec { Kind = "sql", Path = Path.Combine(root, "rebuilt.db"), Sql = "DELETE FROM members" },
             New = new SideSpec { Kind = "sql", Path = Path.Combine(root, "rebuilt.db"), Sql = "SELECT 1" },
-        });
+        }, TestContext.Current.CancellationToken);
         Assert.NotNull(write.Error);
         Microsoft.Data.Sqlite.SqliteConnection.ClearAllPools();
         using var db = new Microsoft.Data.Sqlite.SqliteConnection($"Data Source={Path.Combine(root, "rebuilt.db")};Mode=ReadOnly;Pooling=False");
@@ -300,11 +300,11 @@ public sealed class EngineTests
     [Fact]
     public void A_check_that_cannot_run_says_why_instead_of_throwing()
     {
-        var r = new ParityEngine().Run(new CheckSpec { Name = "x", Old = new SideSpec { Path = "/nowhere/a.csv" }, New = new SideSpec { Path = "/nowhere/b.csv" } });
+        var r = new ParityEngine().Run(new CheckSpec { Name = "x", Old = new SideSpec { Path = "/nowhere/a.csv" }, New = new SideSpec { Path = "/nowhere/b.csv" } }, TestContext.Current.CancellationToken);
         Assert.Equal("ERROR", r.Verdict);
         Assert.Contains("a.csv", r.Error);
         Assert.False(r.Pass);
-        var mixed = new ParityEngine().Run(new CheckSpec { Name = "x", Old = new SideSpec { Path = Samples.File("folders/old") }, New = new SideSpec { Path = Samples.File("members_old.csv") } });
+        var mixed = new ParityEngine().Run(new CheckSpec { Name = "x", Old = new SideSpec { Path = Samples.File("folders/old") }, New = new SideSpec { Path = Samples.File("members_old.csv") } }, TestContext.Current.CancellationToken);
         Assert.Contains("folder is compared with a folder", mixed.Error);
     }
 

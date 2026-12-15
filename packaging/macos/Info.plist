@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- The macOS app bundle's description. The build (.github/workflows/build.yml) fills in __BUILD__ (the CI run's
+     number) and puts it in AVAParityCheck.app/Contents with the icon (Resources/AppIcon.icns). The version is the csproj's
+     <Version> (AVAParityCheck/AVAParityCheck.csproj). -->
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key>
+  <string>AVAParityCheck</string>
+  <key>CFBundleDisplayName</key>
+  <string>AVA Parity Check</string>
+  <key>CFBundleIdentifier</key>
+  <string>io.github.harlock123.avaparitycheck</string>
+  <key>CFBundleExecutable</key>
+  <string>AVAParityCheck</string>
+  <key>CFBundleIconFile</key>
+  <string>AppIcon</string>
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+  <key>CFBundleInfoDictionaryVersion</key>
+  <string>6.0</string>
+  <key>CFBundleShortVersionString</key>
+  <string>0.1.0</string>
+  <key>CFBundleVersion</key>
+  <string>__BUILD__</string>
+  <key>NSHighResolutionCapable</key>
+  <true/>
+  <key>LSApplicationCategoryType</key>
+  <string>public.app-category.developer-tools</string>
+</dict>
+</plist>

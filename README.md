@@ -21,8 +21,17 @@ allow otherwise. See [AI: the chat and agents](#ai-the-chat-and-agents).
 ## Download
 
 Builds for Windows, macOS and Linux (Intel/AMD and ARM) are on the
-[latest release](https://github.com/Harlock123/AVAParityCheck/releases/tag/latest). Unzip or untar and run
-`AVAParityCheck` (`AVAParityCheck.exe` on Windows); nothing else needs installing.
+[latest release](https://github.com/Harlock123/AVAParityCheck/releases/tag/latest). Unzip or untar, then:
+
+- **Windows:** run `AVAParityCheck.exe`.
+- **macOS:** open `AVAParityCheck.app` (drag it to Applications if you like). The builds aren't signed with a developer
+  certificate, so the first time, right-click it and choose Open (or `xattr -dr com.apple.quarantine AVAParityCheck.app`).
+  For `--run` and `--mcp`, the program is `AVAParityCheck.app/Contents/MacOS/AVAParityCheck`.
+- **Linux:** run `./AVAParityCheck`. To put it in the app launcher (Omarchy's included) with its icon, run
+  `./AVAParityCheck install-desktop` once; again if you move the program, and `./AVAParityCheck uninstall-desktop` takes
+  it out. It writes `~/.local/share/applications/avaparitycheck.desktop` and the icon, and needs no root.
+
+Nothing else needs installing.
 
 ## Features
 
@@ -210,7 +219,17 @@ dotnet build
 ```bash
 dotnet run --project AVAParityCheck
 dotnet run --project AVAParityCheck -- --run path/to/suite.parity
+dotnet run --project AVAParityCheck -- install-desktop          # Linux: add it to the app launcher
 ```
+
+**The icon** (AVAParityCheck's own): the old system's output, in amber, beside the rebuild's, in cyan, the rows that
+agree joined by green equals signs and the one that differs picked out in coral, on the same dark tile and colours as
+AVADataMapper's and AVALegacyLens's. It is drawn in `AVAParityCheck/Assets/Icon/AppIcon.svg` (and `AppIcon-small.svg`,
+on a pixel grid for 16 to 24 px); `make-icons.sh` beside them renders `AppIcon.ico` (the Windows .exe's
+`ApplicationIcon`, and every window's icon by `App.axaml`'s style), `AppIcon.png` (the Linux desktop entry's) and
+`AppIcon.icns` (the app bundle's). The build puts the macOS program in `AVAParityCheck.app` with the icon and
+`packaging/macos/Info.plist`, on Linux like everything else: the SDK has already signed the program ad hoc, which is all
+Apple silicon asks.
 
 ## Testing
 
@@ -242,7 +261,9 @@ second writes the README's pictures.
 AVAParityCheck/
 ├── MainWindow.axaml/.cs          — The window: checks, the setup editor, results, files, Run, undo/redo
 ├── MainWindow.Agents.cs          — The AI menu, the chat's place, Connect an Agent, Database Connections
-├── Program.cs                    — The window, --run (CI) or --mcp (agents)
+├── Program.cs                    — The window, --run (CI), --mcp (agents) or install-desktop (Linux)
+├── DesktopEntry.cs               — install-desktop / uninstall-desktop: the Linux launcher entry and icon
+├── Assets/Icon/                  — The icon: SVG sources, make-icons.sh, and the .ico, .png and .icns it writes
 ├── Engine/
 │   ├── Spec.cs                   — Suite, CheckSpec, SideSpec, ColumnRule, FuzzySpec; .parity files
 │   ├── Sources.cs                — Reading sides: CSV, .xlsx, SQL and .qry (read-only)
@@ -261,6 +282,7 @@ AVAParityCheck/
 ├── Views/                        — ResultsView (the summary, also the agents' picture) and DiffGrid
 └── Agents/                       — The AI Chat (Chat/, ChatPanel.cs) and the MCP server (Mcp/)
 tests/AVAParityCheck.Tests/       — Engine and command-line tests; agent, window and door tests (Agents/)
+packaging/macos/Info.plist        — The macOS app bundle's description (the build fills in the run number)
 samples/                          — Made-up extracts, folders and databases with known differences, and their generator
 Screenshots/                      — The README's pictures
 ```

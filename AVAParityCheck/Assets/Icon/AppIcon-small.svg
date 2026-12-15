@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16" shape-rendering="crispEdges">
+  <!-- AppIcon.svg drawn on a 16-pixel grid for the smallest sizes (16 to 24): the two outputs side by side, two
+       rows each, and the coral row that differs across both, whole pixels. -->
+  <rect x="0" y="0" width="16" height="16" rx="3.5" fill="#1d2532" shape-rendering="geometricPrecision"/>
+  <rect x="0.5" y="0.5" width="15" height="15" rx="3" fill="none" stroke="#8fa3bf" stroke-opacity="0.6" stroke-width="1" shape-rendering="geometricPrecision"/>
+  <rect x="2" y="2" width="5" height="12" fill="#f0b45e"/>
+  <rect x="9" y="2" width="5" height="12" fill="#6ad6ee"/>
+  <rect x="3" y="4" width="3" height="1" fill="#7a4512"/>
+  <rect x="3" y="11" width="3" height="1" fill="#7a4512"/>
+  <rect x="10" y="4" width="3" height="1" fill="#0f4d61"/>
+  <rect x="10" y="11" width="3" height="1" fill="#0f4d61"/>
+  <rect x="1" y="7" width="14" height="2" fill="#ff6b7d"/>
+  <rect x="7" y="4" width="2" height="1" fill="#8ed46a"/>
+  <rect x="7" y="11" width="2" height="1" fill="#8ed46a"/>
+</svg>

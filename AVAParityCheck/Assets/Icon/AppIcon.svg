@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVAParityCheck's icon: the old system's output (amber) and the rebuild's (cyan) side by side, row against row.
+       The rows that agree are joined by a green equals sign; the one that doesn't is picked out in coral, a
+       difference to explain. The AVA modernisation tools share the dark tile, amber for the old system and cyan for
+       the new. The source of AppIcon.ico, AppIcon.png and AppIcon.icns (with AppIcon-small.svg for the smallest
+       sizes): run make-icons.sh beside it after changing it. -->
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a3446"/><stop offset="1" stop-color="#131923"/>
+    </linearGradient>
+    <linearGradient id="old" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6cf8c"/><stop offset="1" stop-color="#e09f4c"/>
+    </linearGradient>
+    <linearGradient id="new" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9ce6f6"/><stop offset="1" stop-color="#4cc3e0"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="url(#panel)"/>
+  <rect x="10.5" y="10.5" width="235" height="235" rx="45.5" fill="none" stroke="#8fa3bf" stroke-opacity="0.55" stroke-width="5"/>
+  <!-- the two outputs -->
+  <rect x="34" y="40" width="84" height="176" rx="10" fill="url(#old)"/>
+  <rect x="138" y="40" width="84" height="176" rx="10" fill="url(#new)"/>
+  <!-- the row that differs, across both -->
+  <rect x="24" y="112" width="208" height="34" rx="10" fill="#ff6b7d" stroke="#131923" stroke-width="5"/>
+  <!-- their rows -->
+  <g fill="#7a4512">
+    <rect x="48" y="58"  width="56" height="14" rx="5"/>
+    <rect x="48" y="86"  width="44" height="14" rx="5"/>
+    <rect x="48" y="160" width="52" height="14" rx="5"/>
+    <rect x="48" y="188" width="40" height="14" rx="5"/>
+  </g>
+  <g fill="#0f4d61">
+    <rect x="152" y="58"  width="56" height="14" rx="5"/>
+    <rect x="152" y="86"  width="44" height="14" rx="5"/>
+    <rect x="152" y="160" width="52" height="14" rx="5"/>
+    <rect x="152" y="188" width="40" height="14" rx="5"/>
+  </g>
+  <g fill="#5a1020">
+    <rect x="48" y="122" width="56" height="14" rx="5"/>
+    <rect x="152" y="122" width="30" height="14" rx="5"/>
+  </g>
+  <!-- the rows that agree: an equals sign between each pair -->
+  <g fill="#8ed46a">
+    <rect x="121" y="58"  width="14" height="5" rx="2"/><rect x="121" y="67"  width="14" height="5" rx="2"/>
+    <rect x="121" y="86"  width="14" height="5" rx="2"/><rect x="121" y="95"  width="14" height="5" rx="2"/>
+    <rect x="121" y="160" width="14" height="5" rx="2"/><rect x="121" y="169" width="14" height="5" rx="2"/>
+    <rect x="121" y="188" width="14" height="5" rx="2"/><rect x="121" y="197" width="14" height="5" rx="2"/>
+  </g>
+</svg>

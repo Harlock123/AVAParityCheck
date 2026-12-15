@@ -20,6 +20,9 @@ public static class CommandLine
 
         Exit code: 0 when every check passes, 1 when any fails (or can't run), 2 when the command line or suite is wrong.
         Database sides named by a saved connection use the connections kept by the app (AI › Database Connections).
+
+        AVAParityCheck install-desktop     Linux: add the app to the app launcher, with its icon (no window opens).
+        AVAParityCheck uninstall-desktop   Linux: take it out again.
         """;
 
     public static bool Wanted(IReadOnlyList<string> args) => args.Contains("--run", StringComparer.OrdinalIgnoreCase);

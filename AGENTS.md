@@ -22,6 +22,7 @@ dotnet run --project AVAParityCheck -- --mcp      # the MCP server on stdio, no 
                                                   # --http [ADDRESS:]PORT: over the network, port 8772, with a token; --values)
 APC_SHOTS=$PWD/Screenshots dotnet test --filter Screenshots                                        # the README's pictures
 APC_LIVE_SERVER=http://localhost:11434 APC_LIVE_MODEL=qwen3:1.7b dotnet test --filter LiveModelTests   # a real model, both APIs
+dotnet run --project AVAParityCheck -- install-desktop  # Linux: add it to the app launcher (no window)
 python3 samples/make_samples.py                    # rebuild the samples (deterministic; the tests count their differences)
 ```
 
@@ -99,6 +100,13 @@ python3 samples/make_samples.py                    # rebuild the samples (determ
   at a temporary folder before any test; chat tests answer from the fake servers; test windows get key stores and
   pipes of their own (`WindowTests.Open`). Close windows after `History.MarkSaved()`, or the unsaved-changes
   question waits.
+- **The icon** is drawn in `AVAParityCheck/Assets/Icon/AppIcon.svg` (and `AppIcon-small.svg` for 16 to 24 px); run
+  `Assets/Icon/make-icons.sh` after changing either and commit the `.ico`, `.png` and `.icns` it writes. Every window
+  gets the icon from a style in `App.axaml`, so new windows and dialogs need nothing. On macOS the build puts everything
+  published in `AVAParityCheck.app/Contents/MacOS` with `packaging/macos/Info.plist` (no codesign step: the SDK signs
+  the apphost ad hoc, even on Linux; keep its `CFBundleShortVersionString` with the csproj's `<Version>`); on Linux,
+  `AVAParityCheck install-desktop` (`DesktopEntry.cs`, run by `Program` before `--run`, `--mcp` or any window) writes a
+  desktop entry whose `StartupWMClass` is the window's X11 class, `AVAParityCheck`.
 - **The custom controls come from NuGet.** LAWgrid is pinned in the `.csproj`; check it before moving Avalonia past
   11.3.x.
 
