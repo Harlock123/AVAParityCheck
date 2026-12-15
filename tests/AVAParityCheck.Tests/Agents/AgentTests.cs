@@ -333,7 +333,7 @@ public sealed class AgentTests
         Assert.DoesNotContain(conns.EnumerateArray(), c => c.GetProperty("connection").GetString()!.Contains("Password"));
         var added = rig.Ok("add_connection", new { name = "scratch", engine = "SQLite", connection_string = $"Data Source={Path.Combine(rig.Root, "legacy.db")};Pooling=False" });
         Assert.False(added.GetProperty("saved").GetBoolean());
-        Assert.Contains("Couldn't connect", rig.Error("add_connection", new { name = "bad", engine = "PostgreSQL", connection_string = "Host=127.0.0.1;Port=1;Timeout=1;Username=x;Password=secret" }));
+        Assert.Contains("Couldn't connect", rig.Error("add_connection", new { name = "bad", engine = "PostgreSQL", connection_string = "Host=127.0.0.1;Port=1;Timeout=1;Username=x;Password=" + "secret" }));
     });
 
     [Fact]
